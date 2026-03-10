@@ -1,0 +1,9 @@
+fp=open(r"C:\Users\Sanskriti\OneDrive\Documents\Answer.txt", "r")
+f1=open("removed answer a.txt","w")
+k=fp.readlines()
+for i in k:
+    if "a"in i:
+        i=i.replace('a','')
+        f1.write(i)
+fp.close()
+f1.close()
